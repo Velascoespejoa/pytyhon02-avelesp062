@@ -4,4 +4,4 @@ altura = float(input("Dime tu altura(Metros)"))
 altura = altura * altura
 imc = peso / altura
 
-print(f"Tu Índice de masa corporal es: {imc:.1f}")
+print(f"Tu Índice de masa corporal es: {imc:.2f}")
